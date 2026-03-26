@@ -1,0 +1,27 @@
+{
+  "main": {
+    "knn_accuracy": 0.9999602306621596,
+    "knn_std": 7.953867568106787e-05,
+    "neighbor_consistency": 0.9999661206194329
+  },
+  "control": {
+    "knn_accuracy": 0.6480212953038007,
+    "knn_std": 0.12710280273826485,
+    "neighbor_consistency": 0.6837168331911873
+  },
+  "n_samples": 75431,
+  "n_positive": 36944,
+  "n_negative": 38487,
+  "ica_excluded_listener": [
+    2,
+    7,
+    9,
+    13
+  ],
+  "ica_excluded_speaker": [
+    1,
+    4,
+    11,
+    12
+  ]
+}
