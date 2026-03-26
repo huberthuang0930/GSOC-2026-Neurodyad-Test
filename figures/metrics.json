@@ -1,13 +1,13 @@
 {
   "main": {
-    "knn_accuracy": 0.9999602306621596,
-    "knn_std": 7.953867568106787e-05,
-    "neighbor_consistency": 0.9999661206194329
+    "knn_accuracy": 0.9999734871081063,
+    "knn_std": 5.302578378736377e-05,
+    "neighbor_consistency": 0.9999734857021649
   },
   "control": {
-    "knn_accuracy": 0.6480212953038007,
-    "knn_std": 0.12710280273826485,
-    "neighbor_consistency": 0.6837168331911873
+    "knn_accuracy": 0.5601927144186415,
+    "knn_std": 0.09085568304908884,
+    "neighbor_consistency": 0.6267081468126131
   },
   "n_samples": 75431,
   "n_positive": 36944,
